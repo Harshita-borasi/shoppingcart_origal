@@ -1,0 +1,20 @@
+{% include 'front_page_header.html' %}
+<section class="mid_content">
+    <div class="row">
+        {% for item in itemlist %}
+         <!--div item box1 start -->
+            <div class="item_box">
+                <div class="item_box_img"> 
+                    <img src="image/kids_wear.jpg">
+                </div>
+                <div class="item_box_heading">
+                        <span>{{item.itemname}}</span>
+                        <span>{{item.sp}}</span>
+                        <span>{{item.discount}}% OFF</span>
+                        <span>SHOP NOW</span>
+                    </div>
+            </div>
+        {% endfor%} 
+           <!--div item box end   -->
+    </div>     
+</section>
