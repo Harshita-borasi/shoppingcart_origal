@@ -1,0 +1,37 @@
+{% include "header_item.html"%}
+
+<div class="col-md-9"> 
+<form action="/addcustomer_submit/" method="post">
+<h3>Add Customer</h3>
+<span style="color:red; background-color:yellow;">{{msg}}</span>
+<table align="center" border="1">
+ {% csrf_token %}
+<tr>
+ <td>Enter Customer first Name</td>
+ <td><input type="text" name="fname"/></td>
+
+</tr>
+<tr>
+ <td>Enter Customer last Name</td>
+ <td><input type="text" name="lname"/></td>
+
+</tr>
+
+<tr>
+ <td>Enter Email</td>
+ <td><input type="email" name="email"/></td>
+
+</tr>
+<tr>
+ <td>Enter password</td>
+ <td><input type="password" name="password"/></td>
+
+</tr>
+
+<tr>
+ <td colspan="2"><input type="submit" value="Add Customer"/></td>
+</tr>
+</table>
+</form>
+</div>
+{% include "footer_item.html"%}

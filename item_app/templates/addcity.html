@@ -1,0 +1,30 @@
+{% include "header_item.html" %}
+<div class="col-md-9"> 
+<form action="/addcity_submit/" method="post">
+<h3>Add City</h3>
+<span style="color:red; background-color:yellow;">{{msg}}</span>
+<table align="center" border="1">
+ {% csrf_token %}
+<tr>
+ <td>Enter City Name</td>
+ <td><input type="text" name="city_name"/></td>
+
+</tr>
+<tr>
+ <td>Select state</td>
+ <td><select name="stateid">
+    <option value="">Select State </option>
+    {% for obj in statelist %}
+<option value="{{obj.id}}">{{obj.statename}}</option> 
+    {% endfor %}   
+ </select></td>
+
+</tr>
+<tr>
+ <td colspan="2"><input type="submit" value="Add City "/></td>
+ 
+</tr>
+</table>
+</form>
+</div>
+{% include "footer_item.html"%}

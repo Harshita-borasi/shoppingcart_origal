@@ -1,0 +1,20 @@
+{% include "header_item.html" %}
+<div class="col-md-9"> 
+<form action="/addcat_submit/" method="post">
+<h3>Add Category</h3>
+<span style="color:red; background-color:yellow;">{{msg}}</span>
+<table align="center" border="1">
+ {% csrf_token %}
+<tr>
+ <td>Enter Category Name</td>
+ <td><input type="text" name="cat_name"/></td>
+
+</tr>
+<tr>
+ <td colspan="2"><input type="submit" value="Add Category"/></td>
+ 
+</tr>
+</table>
+</form>
+</div>
+{% include "footer_item.html"%}
