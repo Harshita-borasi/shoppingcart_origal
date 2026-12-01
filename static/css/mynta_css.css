@@ -1,0 +1,99 @@
+*{
+            margin: 0;
+            padding: 0;
+        }
+        .container{
+            width: 1200px;
+            height: auto;
+            min-height: 550px;
+            /*background-color: #b4b6de;*/
+            margin: 0 auto;
+        }
+        nav {
+            background-color: white;
+            height: 100px;
+        }
+        nav ul li{
+            display: inline; /* display inline bring all blocking element inone line, but width and height is not applicable */
+            line-height: 90px;
+            margin: 0 10px;
+        }
+        nav ul li a {
+            color: #282c3f;
+            font-size: 20px;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+        nav ul li input{
+            width: 270px;
+            height: 40px;
+        }
+        .banner_flat_off_1{
+            width: 1000px;
+            margin: 0 auto;
+            height: 100px;
+        }
+        .banner_flat_off_1 img {
+            width: 1000px;
+            height: 100px;
+        } 
+        .banner_flat_off_2 {
+            width: 1200px;
+            margin-top: 10px;
+            height: 400px;
+            background-image: url('image/banner.jpg');
+            background-size: 1200px 400px;
+        } 
+        .mid_content{
+            width: 1200px;
+            height: auto;
+            min-height: 100px;
+        }
+        .mid_content h1 {
+            text-align: center;
+            color: gold;
+        }
+        .row{
+            width: 1000px;
+            height: 270px;
+            margin: 25px auto;
+            border: 0px solid red;
+            box-sizing: border-box;
+        }
+        .item_box{
+            width: 146px;
+            height: 270px;
+            margin-right: 20px;
+            background-color: gold;
+            float: left;
+
+        }
+        .item_box :nth-child(6){
+            margin-right: 0px;
+            float: right;
+        } 
+        .item_box_img{
+            width: 130px;
+            height: 180px;
+            padding:10px ;
+        }
+        .item_box_img img{
+            width: 130px;
+            height: 180px;
+        }
+        .item_box_heading span{
+            display: block;
+            color: maroon;
+            text-align: center;
+            font-weight: bold;
+
+        }
+        .item_box_heading span:nth-child(1){
+            font-size: 16px;
+        }
+        .item_box_heading span:nth-child(2){
+            font-size: 24px;
+        }
+        .item_box_heading span:nth-child(3){
+            font-size: 16px;
+        }
